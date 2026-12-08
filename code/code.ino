@@ -7,14 +7,14 @@
 
 
 const char* ssid     = "Prateek";
-const char* password = "justdoelectronics@#12345";
+const char* password = "justdoelectronics";
 
 
-#define FLOW_SENSOR_PIN  35   
-#define GAS_SENSOR_PIN   32  
-#define RELAY_PIN        26  
+#define FLOW_SENSOR_PIN  33   
+#define GAS_SENSOR_PIN   34 
+#define RELAY_PIN        4
 #define LED1_PIN         14  
-#define LED2_PIN         25
+#define LED2_PIN         12
 #define WIFI_LED_PIN     27
 #define LCD_SDA_PIN      21  
 #define LCD_SCL_PIN      22  
